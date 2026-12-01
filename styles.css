@@ -63,4 +63,4 @@ h1{font-family:"Gulfs Display",Impact,sans-serif;font-size:clamp(64px,9vw,126px)
 }
 .phone-callout-mask{position:absolute;z-index:1;left:0;right:0;top:76.9%;bottom:0;background:#fff;pointer-events:none}.phone-case-bottom{position:absolute;z-index:2;left:32.6%;top:76.35%;width:34.8%;height:3.1%;background:#c8c9cd;border-radius:0 0 13% 13% / 0 0 100% 100%;pointer-events:none}
 
-.bathhouse-art--replacement img{mix-blend-mode:multiply}
+.bathhouse-art--replacement{width:100%;max-width:none;margin:0;padding:0}.bathhouse-art--replacement img{display:block;width:100%;height:auto;max-height:none;object-fit:cover;mix-blend-mode:multiply}
