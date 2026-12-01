@@ -1,6 +1,5 @@
-@font-face{font-family:"Hangyaboly";src:url("./Hangyaboly.ttf") format("truetype");font-display:swap;font-weight:400}
 @font-face{font-family:"Gulfs Display";src:url("./gulfs-display-normal.ttf") format("truetype");font-display:swap;font-weight:400}
-:root{--bordo:#6E2828;--turquoise:#57A5CC;--gray:#394461;--yellow:#FFDE59;--green:#2B9854;--pink:#FBAFD5;--lightgreen:#A3C1AD;--silver:#D2DDE0;--ink:var(--gray);--paper:#F7F7F5;--display:"Hangyaboly",Impact,"Arial Black",sans-serif;--body:"Hangyaboly",Impact,sans-serif}
+:root{--bordo:#6E2828;--turquoise:#57A5CC;--gray:#394461;--yellow:#FFDE59;--green:#2B9854;--pink:#FBAFD5;--lightgreen:#A3C1AD;--silver:#D2DDE0;--ink:var(--gray);--paper:#FFF6E7;--display:"League Spartan",Impact,"Arial Black",sans-serif;--body:"League Spartan",Impact,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:18px}
